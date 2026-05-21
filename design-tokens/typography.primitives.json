@@ -1,0 +1,379 @@
+{
+  "Font Family": {
+    "Family Sans": {
+      "$type": "string",
+      "$value": "Oswald",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:639",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_FAMILY"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-family-sans)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Family Mono": {
+      "$type": "string",
+      "$value": "Plus Jakarta Sans",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:632",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_FAMILY"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-family-mono)"
+        },
+        "com.figma.type": "string"
+      }
+    }
+  },
+  "Size": {
+    "Scale 01": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:627",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-01)"
+        }
+      }
+    },
+    "Scale 02": {
+      "$type": "number",
+      "$value": 14,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:610",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-02)"
+        }
+      }
+    },
+    "Scale 03": {
+      "$type": "number",
+      "$value": 18,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:622",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-03)"
+        }
+      }
+    },
+    "Scale 04": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:634",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-06)"
+        }
+      }
+    },
+    "Scale 05": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:804",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-06)"
+        }
+      }
+    },
+    "Scale 06": {
+      "$type": "number",
+      "$value": 64,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:629",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-09)"
+        }
+      }
+    },
+    "Scale 07": {
+      "$type": "number",
+      "$value": 96,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:631",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-scale-10)"
+        }
+      }
+    }
+  },
+  "Weight": {
+    "Thin": {
+      "$type": "number",
+      "$value": 100,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:625",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-thin)"
+        }
+      }
+    },
+    "Thin Italic": {
+      "$type": "string",
+      "$value": "Thin Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:628",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-thin-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Extra Light": {
+      "$type": "number",
+      "$value": 200,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:621",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-extra-light)"
+        }
+      }
+    },
+    "Extralight Italic": {
+      "$type": "string",
+      "$value": "Extra Light Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:633",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-extralight-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Light": {
+      "$type": "number",
+      "$value": 300,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:612",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-light)"
+        }
+      }
+    },
+    "Light Italic": {
+      "$type": "string",
+      "$value": "Light Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:620",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-light-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Regular": {
+      "$type": "number",
+      "$value": 400,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:626",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-regular)"
+        }
+      }
+    },
+    "Regular Italic": {
+      "$type": "string",
+      "$value": "Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:635",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-regular-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Medium": {
+      "$type": "number",
+      "$value": 500,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:638",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-medium)"
+        }
+      }
+    },
+    "Medium Italic": {
+      "$type": "string",
+      "$value": "Medium Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:623",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-medium-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Semibold": {
+      "$type": "number",
+      "$value": 600,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:619",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-semibold)"
+        }
+      }
+    },
+    "Semibold Italic": {
+      "$type": "string",
+      "$value": "Semi Bold Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:617",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-semibold-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Bold": {
+      "$type": "number",
+      "$value": 700,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:618",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-bold)"
+        }
+      }
+    },
+    "Bold Italic": {
+      "$type": "string",
+      "$value": "Bold Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:614",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-bold-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Extra Bold": {
+      "$type": "number",
+      "$value": 800,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:616",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-extra-bold)"
+        }
+      }
+    },
+    "Extra Bold Italic": {
+      "$type": "string",
+      "$value": "Extra Bold Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:615",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-extra-bold-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    },
+    "Black": {
+      "$type": "number",
+      "$value": 900,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:613",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-black)"
+        }
+      }
+    },
+    "Black Italic": {
+      "$type": "string",
+      "$value": "Black Italic",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:611",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-weight-black-italic)"
+        },
+        "com.figma.type": "string"
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mode 1"
+  }
+}

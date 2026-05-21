@@ -1,0 +1,527 @@
+{
+  "Display hero": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Oswald",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:642",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:8feb23ae475a148a097b3d377f1ad3d3ef732c32/-1:-1",
+          "targetVariableName": "Font Family/Family Sans",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 96,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:761",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:2f113099aa731f5583a313255bc35861c5310f09/-1:-1",
+          "targetVariableName": "Size/Scale 07",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 700,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:762",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:f09251acddf0558956f880bae054472694f33560/-1:-1",
+          "targetVariableName": "Weight/Bold",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 96,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:805",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": -2.880000114440918,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:824",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "Display section": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Oswald",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:751",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:8feb23ae475a148a097b3d377f1ad3d3ef732c32/-1:-1",
+          "targetVariableName": "Font Family/Family Sans",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 64,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:769",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:968d14e1be51763699eaf600423a00e6b88b3742/-1:-1",
+          "targetVariableName": "Size/Scale 06",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 700,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:770",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:f09251acddf0558956f880bae054472694f33560/-1:-1",
+          "targetVariableName": "Weight/Bold",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 64,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:810",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": -1.2799999713897705,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:832",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "Heading large": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Oswald",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:752",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:8feb23ae475a148a097b3d377f1ad3d3ef732c32/-1:-1",
+          "targetVariableName": "Font Family/Family Sans",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 32,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:777",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:1d2814f1213bcf80a4ab5568477f7c4ab6c567cc/-1:-1",
+          "targetVariableName": "Size/Scale 04",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 500,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:778",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e8535f7f2bae0d14ad97c468f8e8d40a5773dcff/-1:-1",
+          "targetVariableName": "Weight/Medium",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 40,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:813",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": -0.3199999928474426,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:835",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "Body editorial": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Plus Jakarta Sans",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:753",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0be8e40e1bbbd51c0cd02334b40f7bd9bf5333d7/-1:-1",
+          "targetVariableName": "Font Family/Family Mono",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 18,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:785",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:fdedc7085c2a712c86bba85b2f0a370c7e5d97cd/-1:-1",
+          "targetVariableName": "Size/Scale 03",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 400,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:786",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b21210d926ac9dcb95f773047fc34e2d02ca9336/-1:-1",
+          "targetVariableName": "Weight/Regular",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 28,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:817",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": 0,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:838",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "Body technical": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Plus Jakarta Sans",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:754",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0be8e40e1bbbd51c0cd02334b40f7bd9bf5333d7/-1:-1",
+          "targetVariableName": "Font Family/Family Mono",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 14,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:793",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:55459657a81ccf460f8a90a8370ea7f520132815/-1:-1",
+          "targetVariableName": "Size/Scale 02",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 500,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:794",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:e8535f7f2bae0d14ad97c468f8e8d40a5773dcff/-1:-1",
+          "targetVariableName": "Weight/Medium",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 20,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:820",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": 0.14000000059604645,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:841",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "Label mono": {
+    "Font Family": {
+      "$type": "string",
+      "$value": "Plus Jakarta Sans",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:755",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ],
+        "com.figma.type": "string",
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:0be8e40e1bbbd51c0cd02334b40f7bd9bf5333d7/-1:-1",
+          "targetVariableName": "Font Family/Family Mono",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Size": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:801",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_SIZE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-size)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:b7796033478f14f8e709f4133f960816801112ea/-1:-1",
+          "targetVariableName": "Size/Scale 01",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Font Weight": {
+      "$type": "number",
+      "$value": 700,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:802",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "FONT_STYLE"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        },
+        "com.figma.aliasData": {
+          "targetVariableId": "VariableID:f09251acddf0558956f880bae054472694f33560/-1:-1",
+          "targetVariableName": "Weight/Bold",
+          "targetVariableSetId": "VariableCollectionId:790a5414175b8cc488bf90c8d4278a7f48f9a8fb/-1:-1",
+          "targetVariableSetName": "🔤 Typography Primitives"
+        }
+      }
+    },
+    "Line Height": {
+      "$type": "number",
+      "$value": 16,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:823",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LINE_HEIGHT"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    },
+    "Letter Spacing": {
+      "$type": "number",
+      "$value": 0.47999998927116394,
+      "$extensions": {
+        "com.figma.variableId": "VariableID:42:844",
+        "com.figma.hiddenFromPublishing": true,
+        "com.figma.scopes": [
+          "LETTER_SPACING"
+        ],
+        "com.figma.codeSyntax": {
+          "WEB": "var(--sds-typography-title-hero-font-weight)"
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Mode 1"
+  }
+}
