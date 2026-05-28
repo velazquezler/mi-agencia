@@ -1,0 +1,120 @@
+#process {
+  padding: var(--sds-size-space-2400) var(--sds-size-space-2400);
+  position: relative;
+  overflow: hidden;
+}
+
+.process-bg {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 60%;
+  background: linear-gradient(to top, var(--color-surface-1) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.process-timeline {
+  position: relative;
+  margin-top: var(--sds-size-space-2400);
+}
+
+.process-spine {
+  position: absolute;
+  left: 24px;
+  top: 24px;
+  bottom: 24px;
+  width: 1px;
+  background: var(--color-border);
+}
+
+.process-spine-fill {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  background: var(--color-accent);
+  height: 0%;
+  transition: none;
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: var(--sds-size-space-1200);
+  padding-bottom: var(--sds-size-space-2400);
+  align-items: start;
+  opacity: 0.35;
+  transition: opacity 0.4s ease;
+}
+
+.process-step.is-active { opacity: 1; }
+
+.process-step-dot {
+  width: 48px; height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-canvas);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  transition: border-color 0.3s ease, background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.process-step.is-active .process-step-dot {
+  border-color: var(--color-accent);
+  background: rgba(200,241,58,0.08);
+}
+
+.process-step-number {
+  font-family: var(--sds-typography-family-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+}
+
+.process-step.is-active .process-step-number { color: var(--color-accent); }
+
+.process-step-content {
+  padding-top: var(--sds-size-space-300);
+}
+
+.process-step-title {
+  font-family: var(--sds-typography-family-sans);
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  margin-bottom: var(--sds-size-space-400);
+}
+
+.process-step-desc {
+  font-family: var(--sds-typography-family-mono);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  max-width: 520px;
+}
+
+.process-step-deliverables {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sds-size-space-200);
+  margin-top: var(--sds-size-space-800);
+}
+
+.process-deliverable {
+  font-family: var(--sds-typography-family-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  padding: var(--sds-size-space-100) var(--sds-size-space-300);
+  background: rgba(200,241,58,0.08);
+  border: 1px solid rgba(200,241,58,0.15);
+  border-radius: var(--sds-size-radius-100);
+}
